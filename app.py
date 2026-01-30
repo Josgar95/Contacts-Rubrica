@@ -20,6 +20,7 @@ def print_loop_prints():
 
 
 def main():
+    # for this commit i added a comment
     print("Contacts MongoDB")
     print_loop_prints()
 
